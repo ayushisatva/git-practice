@@ -1,2 +1,2 @@
 // app.js
-console.log("App loaded");
+console.log("Script updated");
